@@ -1,1 +1,1 @@
-# https-ongky77.github.io-latihan-bc-
+https://ongky77.github.io/latihan-bc/.
